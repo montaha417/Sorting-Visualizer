@@ -1,0 +1,57 @@
+/* Bars styling */
+.bar {
+  background-color: #0d6efd;
+  border-radius: 3px 3px 0 0;
+  width: 10%;
+  min-height: 5px;
+  transition: height 0.3s ease, background-color 0.3s ease;
+}
+
+#visualizer {
+  height: 350px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  overflow-x: auto;
+  gap: 4px;
+}
+
+
+
+/* Highlight bars during operations */
+.bar.highlight {
+  background-color: #dc3545 !important; /* Bootstrap danger color */
+}
+
+/* Number input fields */
+#numberInputs input[type="number"] {
+  width: 60px;
+  margin: 3px;
+  border-radius: 0.375rem;
+  border: 1px solid #ced4da;
+  padding: 0.25rem;
+  text-align: center;
+  transition: border-color 0.2s ease;
+}
+
+#numberInputs input[type="number"]:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+}
+/* Responsive tweaks */
+@media (max-width: 576px) {
+  #numberInputs input[type="number"] {
+    width: 40px;
+    margin: 2px;
+  }
+
+  .bar {
+    width: 15px;
+  }
+}
